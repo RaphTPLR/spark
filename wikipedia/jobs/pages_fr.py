@@ -23,7 +23,9 @@ def main():
         sys.exit("Usage : pages_fr.py AAAAMMJJ")
 
     jour = sys.argv[1]
-    conf = SparkConf().setAppName("Wikipedia FR - " + jour)
+    conf = SparkConf().setAppName("Wikipedia FR - " + jour).setMaster(
+        "spark://spark-master:7077"
+    )
     sc = SparkContext(conf=conf)
     try:
         chemin = "/work/data/pageviews/{0}/pageviews-{0}-*.gz".format(jour)
