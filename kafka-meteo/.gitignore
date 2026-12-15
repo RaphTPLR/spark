@@ -1,0 +1,17 @@
+/work/checkpoints/*
+!/work/checkpoints/.gitkeep
+/work/logs/*
+!/work/logs/.gitkeep
+/work/data/*
+!/work/data/.gitkeep
+/myhadoop/*
+!/myhadoop/.gitkeep
+/work/spark-warehouse/
+/work/metastore_db/
+/work/derby.log
+/work/spark-events/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+desktop.ini
+Thumbs.db
